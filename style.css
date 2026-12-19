@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+body { overflow: hidden; background: #1a120b; color: #fff; }
+
+#hud {
+  position: fixed; top: 16px; left: 16px;
+  display: flex; flex-direction: column; gap: 10px;
+  pointer-events: none; z-index: 5;
+}
+.bar-box .label { font-size: 13px; margin-bottom: 4px; text-shadow: 0 1px 4px #000; }
+.bar { width: 220px; height: 14px; background: rgba(0,0,0,0.6); border: 1px solid #fff4; border-radius: 6px; overflow: hidden; }
+.fill { height: 100%; width: 100%; transition: width 0.15s ease; }
+.fill.hero { background: linear-gradient(90deg, #2ecc71, #27ae60); }
+.fill.sheikh { background: linear-gradient(90deg, #f1c40f, #e67e22); }
+#score { font-size: 16px; font-weight: bold; text-shadow: 0 1px 4px #000; margin-top: 4px; }
+
+#controls {
+  position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%);
+  background: rgba(0,0,0,0.5); padding: 8px 16px; border-radius: 20px;
+  font-size: 13px; pointer-events: none; z-index: 5;
+}
+
+#overlay {
+  position: fixed; inset: 0; background: rgba(20, 12, 6, 0.85);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px; z-index: 10; text-align: center;
+}
+#overlay.hidden { display: none; }
+#overlay h1 { font-size: 42px; color: #f5c378; }
+#overlay p { font-size: 18px; color: #eee; }
+#start-btn {
+  padding: 12px 32px; font-size: 18px; font-weight: bold;
+  background: #e67e22; color: #fff; border: none; border-radius: 8px;
+  cursor: pointer; transition: 0.2s;
+}
+#start-btn:hover { background: #d35400; transform: scale(1.05); }
